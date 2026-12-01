@@ -1,62 +1,72 @@
-# Hi there! 👋 I'm Ameen Abdulrasheed
+# Hi, I'm Ameen (PY)
 
-### 🌱 Data Scientist | Software Developer | Data Engineer | Researcher
+I build agentic AI systems and the data pipelines underneath them. Co-founder of **Opifer**, lead developer of **MedicAI**.
 
-Welcome to my GitHub profile! I am passionate about solving real-world problems with data and building software solutions. My interests span across data pipelines, data modeling, cloud data engineering, and more.
-
----
-
-### 🛠 Languages and Tools I've Worked With:
-- **Python** 🐍
-- **SQL** 🛢
-- **JavaScript** ☕️
-- **HTML/CSS** 🌐
-- **Bash/Shell** 🖥
-- **Git** 🌳
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=Regression-Implementation&card_width=800)](https://github.com/rashadmin/Regression-Implementation)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=ny-taxi-workflow-orchestration)](https://github.com/rashadmin/ny-taxi-workflow-orchestration)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=password_game)](https://github.com/rashadmin/password_game)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=medai)](https://github.com/rashadmin/medai)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=map_app)](https://github.com/rashadmin/map_app)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rashadmin&repo=Air-Quality-Prediction-in-Vanderbijlpark-TimeSeries-Model-)](https://github.com/rashadmin/Air-Quality-Prediction-in-Vanderbijlpark-TimeSeries-Model-)
-
----
-### 🚀 Languages I've Worked With
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rashadmin&show_owner=true&hide=cython,c++,roff&layout=donut-vertical&langs_count=10&theme=transparent&card_width=800)
-
-### 📈 GitHub Stats (2024)
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=rashadmin&show_icons=true&theme=transparent&card_width=800)
-
-### 🔥 Total Commits & Contributions
-[![Total Contributions](https://github-readme-stats.vercel.app/api?username=rashadmin&count_private=true&include_all_commits=true)](https://github.com/rashadmin/)
+[LinkedIn](https://linkedin.com/in/pytech) · [Portfolio](https://rashadmin.github.io) · [Email](mailto:pysama.tech@gmail.com)
 
 ---
 
-### 📫 How to reach me:
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/pytech/)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
-- Email: pytech.sama@gmail.com
+## What I'm building now
+
+**MedicAI** is a WhatsApp-first AI emergency-response platform. It guides bystanders through a medical emergency in real time and pre-alerts nearby hospitals.
+
+- Multi-agent orchestration with **LangGraph**, served through **FastAPI** with **SSE** streaming
+- Direct **WhatsApp Cloud API** integration (interactive buttons, lists, encrypted Flows)
+- **LangSmith** tracing for production observability
+- Public groundwork: [`medic_ai_agent`](https://github.com/rashadmin/medic_ai_agent)
 
 ---
 
-### ⚡ Fun fact:
-When I’m not coding, you can find me following major soccer tournaments like the World Cup and the UEFA European Championship!
+## Focus areas
 
+| Area | What I work with |
+| --- | --- |
+| Agentic AI | LangGraph, LangChain, RAG, Gemini API, Pydantic structured outputs, human-in-the-loop |
+| Backend | Python, FastAPI, REST design, SSE streaming, Redis, PostgreSQL |
+| Data engineering | Apache Airflow, Docker, ETL pipeline design |
+| Data science | Pandas, NumPy, Scikit-learn, time-series, clustering, regression |
+| Frontend | Next.js, TypeScript, Tailwind, built with AI-assisted tooling on top of React fundamentals |
 
-<!--
-**rashadmin/rashadmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!--START_SECTION:stats-->
+<!--END_SECTION:stats-->
+
+<!--START_SECTION:repos-->
+| Repo | About | Language | Updated |
+| --- | --- | --- | --- |
+| [medic_ai_agent](https://github.com/rashadmin/medic_ai_agent) | AI first-aid agent built on LangGraph with human-in-the-loop confirmation | Python | - |
+| [medai](https://github.com/rashadmin/medai) | Flask and Gemini first-aid assistant with YouTube video resources | Python | - |
+| [map_app](https://github.com/rashadmin/map_app) | Streamlit and Folium dashboard of Nigeria's power infrastructure | Python | - |
+| [Regression-Implementation](https://github.com/rashadmin/Regression-Implementation) | Regression models implemented from scratch with gradient descent | - | - |
+<!--END_SECTION:repos-->
+
+---
+
+## Languages across my repos
+
+<!--START_SECTION:languages-->
+Filled in automatically by the daily workflow.
+<!--END_SECTION:languages-->
+
+---
+
+## Recent activity
+
+<!--START_SECTION:activity-->
+Filled in automatically by the daily workflow.
+<!--END_SECTION:activity-->
+
+---
+
+## Community
+
+I led an NYSC ICT CDS group in Surulere, Lagos, teaching secondary school students Python and prompt engineering.
+
+## Background
+
+B.Eng. Electrical & Electronics Engineering (Control Systems), University of Ilorin, 2025. Second Class Upper Honours.
+
+<sub>Sections between the markers refresh daily through a GitHub Action in this repo.</sub>
