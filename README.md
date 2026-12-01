@@ -1,72 +1,68 @@
-# Hi, I'm Ameen (PY)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Ameen Abdulrasheed (PY): agentic AI, data engineering and backend" width="100%">
+</picture>
 
-I build agentic AI systems and the data pipelines underneath them. Co-founder of **Opifer**, lead developer of **MedicAI**.
+<p align="center">
+  <a href="https://rashadmin.github.io">Portfolio</a> ·
+  <a href="https://linkedin.com/in/pytech">LinkedIn</a> ·
+  <a href="mailto:pysama.tech@gmail.com">Email</a>
+</p>
 
-[LinkedIn](https://linkedin.com/in/pytech) · [Portfolio](https://rashadmin.github.io) · [Email](mailto:pysama.tech@gmail.com)
+> [!NOTE]
+> **Now:** building **MedicAI** at Opifer, an AI-guided emergency-response layer that runs inside WhatsApp and pre-alerts nearby hospitals while a bystander is still on the scene.
 
----
+## MedicAI in one picture
 
-## What I'm building now
+```mermaid
+flowchart LR
+  U([Bystander on WhatsApp]) -->|message| W[WhatsApp Cloud API]
+  W -->|webhook| A[FastAPI backend]
+  A <-->|SSE stream| G{{LangGraph orchestrator}}
+  G --> H[Hospital coordination agent]
+  G --> P[Patient history agent]
+  H -->|nearby search| F[(Foursquare Places)]
+  H -->|pre-alert| D[GuardianVital hospital dashboard]
+  G -. traces .-> L[LangSmith]
+```
 
-**MedicAI** is a WhatsApp-first AI emergency-response platform. It guides bystanders through a medical emergency in real time and pre-alerts nearby hospitals.
+- **Agents:** async subagents orchestrated with LangGraph, one for hospital coordination and one for patient history.
+- **Messaging:** WhatsApp Cloud API integrated directly, with interactive buttons, option lists and an encrypted Flow for onboarding.
+- **Safety by design:** structured outputs with Pydantic and human-in-the-loop confirmation steps, so medical guidance is validated before it reaches a user. The public groundwork is [`medic_ai_agent`](https://github.com/rashadmin/medic_ai_agent).
 
-- Multi-agent orchestration with **LangGraph**, served through **FastAPI** with **SSE** streaming
-- Direct **WhatsApp Cloud API** integration (interactive buttons, lists, encrypted Flows)
-- **LangSmith** tracing for production observability
-- Public groundwork: [`medic_ai_agent`](https://github.com/rashadmin/medic_ai_agent)
+## By the numbers
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="GitHub stats and language breakdown" width="100%">
+</picture>
 
-## Focus areas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
+  <img src="assets/heatmap-light.svg" alt="Contribution heatmap for the last year" width="100%">
+</picture>
 
-| Area | What I work with |
-| --- | --- |
-| Agentic AI | LangGraph, LangChain, RAG, Gemini API, Pydantic structured outputs, human-in-the-loop |
-| Backend | Python, FastAPI, REST design, SSE streaming, Redis, PostgreSQL |
-| Data engineering | Apache Airflow, Docker, ETL pipeline design |
-| Data science | Pandas, NumPy, Scikit-learn, time-series, clustering, regression |
-| Frontend | Next.js, TypeScript, Tailwind, built with AI-assisted tooling on top of React fundamentals |
-
----
-
-## Selected work
-
-<!--START_SECTION:stats-->
-<!--END_SECTION:stats-->
+## Selected repositories
 
 <!--START_SECTION:repos-->
-| Repo | About | Language | Updated |
-| --- | --- | --- | --- |
-| [medic_ai_agent](https://github.com/rashadmin/medic_ai_agent) | AI first-aid agent built on LangGraph with human-in-the-loop confirmation | Python | - |
-| [medai](https://github.com/rashadmin/medai) | Flask and Gemini first-aid assistant with YouTube video resources | Python | - |
-| [map_app](https://github.com/rashadmin/map_app) | Streamlit and Folium dashboard of Nigeria's power infrastructure | Python | - |
-| [Regression-Implementation](https://github.com/rashadmin/Regression-Implementation) | Regression models implemented from scratch with gradient descent | - | - |
+- **[medic_ai_agent](https://github.com/rashadmin/medic_ai_agent)** — AI first-aid agent built on LangGraph with human-in-the-loop confirmation<br>`Python`
+- **[medai](https://github.com/rashadmin/medai)** — Flask and Gemini first-aid assistant with YouTube video resources<br>`Python`
+- **[map_app](https://github.com/rashadmin/map_app)** — Streamlit and Folium dashboard of Nigeria's power infrastructure<br>`Python`
+- **[Regression-Implementation](https://github.com/rashadmin/Regression-Implementation)** — Regression models implemented from scratch with gradient descent
 <!--END_SECTION:repos-->
 
----
+## Toolbox
 
-## Languages across my repos
+| | |
+| :-- | :-- |
+| **Agentic AI** | `LangGraph` `LangChain` `RAG` `Gemini API` `Pydantic` `LangSmith` |
+| **Backend** | `Python` `FastAPI` `SSE` `REST` `Redis` `PostgreSQL` |
+| **Data engineering** | `Airflow` `Docker` `ETL design` |
+| **Data science** | `Pandas` `NumPy` `Scikit-learn` `time-series` `clustering` `regression` |
+| **Frontend** | `Next.js` `TypeScript` `Tailwind`, built with AI-assisted tooling on React fundamentals |
 
-<!--START_SECTION:languages-->
-Filled in automatically by the daily workflow.
-<!--END_SECTION:languages-->
+## Beyond the code
 
----
+Led an NYSC ICT CDS group in Surulere, Lagos, teaching secondary school students Python and prompt engineering. B.Eng. Electrical & Electronics Engineering (Control Systems), University of Ilorin, 2025, Second Class Upper Honours.
 
-## Recent activity
-
-<!--START_SECTION:activity-->
-Filled in automatically by the daily workflow.
-<!--END_SECTION:activity-->
-
----
-
-## Community
-
-I led an NYSC ICT CDS group in Surulere, Lagos, teaching secondary school students Python and prompt engineering.
-
-## Background
-
-B.Eng. Electrical & Electronics Engineering (Control Systems), University of Ilorin, 2025. Second Class Upper Honours.
-
-<sub>Sections between the markers refresh daily through a GitHub Action in this repo.</sub>
+<sub>Banner, stats, heatmap and repository list are generated by a GitHub Action in this repo and refresh daily.</sub>
